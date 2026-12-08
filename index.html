@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- JUMP SCARE MODAL -->
+    <div id="jumpscareModal" class="modal">
+      <img src="imagaes1/BOOO.png" alt="Jump Scare" />
+    </div>
+
+    <!-- FIRST MODAL / WELCOME SCREEN -->
+    <div id="welcomeModal" class="welcome-modal">
+      <div class="welcome-content">
+        <h1>WELCOME TO JURASSIC PARK</h1>
+
+        <p>Your escape adventure is about to begin...</p>
+
+        <button onclick="closeWelcomeModal()">START GAME</button>
+      </div>
+    </div>
+
+    <!-- SECOND MODAL -->
+    <div id="second" class="modal2">
+      <div class="modal-content">
+        <div class="modal2-front green">
+          <img
+            src="imagaes1/Entrada Industrial do Jurassic Park.png"
+            alt="Next scene"
+            id="doors"
+            onclick="OpenDoor()"
+          />
+        </div>
+        <div class="modal2-low black">
+          <button id="continue" onclick="OpenDoor()">CONTINUE</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- THIRD MODAL -->
+    <div id="third" class="modal3">
+      <div class="modal-content">
+        <img src="imagaes1/Game.png" alt="Next scene" />
+
+        <button onclick="resetGame()">RESET GAME</button>
+      </div>
+    </div>
+
+    <!-- FLASHLIGHT EFFECT -->
+    <div id="flashlight"></div>
+
+    <!-- BIG ROW -->
+    <div class="big-row">
+      <div class="top-row">
+        <img src="imagaes1/chatimg.png" alt="chat text" class="chat-image" />
+      </div>
+
+      <!-- MIDDLE ROW -->
+      <div class="middle-row center-content" id="mid"></div>
+    </div>
+
+    <!-- BOTTOM ROW -->
+    <div class="bottom-row">
+      <!-- LIFE BAR -->
+      <div class="box">
+        alt="Player life bar" class="life-image" onclick="modalOpen()" />
+      </div>
+
+      <!-- INVENTORY BAR -->
+      <div class="inventory">
+        <img
+          src="imagaes1/Barra_de_inventário_neon_com_lanterna_pixelada-removebg-preview.png"
+          alt="Inventory bar"
+          class="inventory-image"
+        />
+      </div>
+
+      <!-- FLASHLIGHT -->
+      <div class="box">
+        <img
+          src="imagaes1/images-removebg-preview (9).png"
+          alt="Flashlight"
+          id="flashlightItem"
+          class="flashlight-image"
+        />
+      </div>
+    </div>
+
+    <!-- DINOSAUR SOUND -->
+    <audio src="sounds/dinoSounds.mp3" id="dinoSounds"></audio>
+
+    <audio src="sounds/spookyDino.mp3" id="jurrasicsounds"></audio>
+
+    <audio id="introSound" src="sounds/spookyDino.mp3"></audio>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
