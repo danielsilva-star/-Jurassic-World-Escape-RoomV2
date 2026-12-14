@@ -1,20 +1,10 @@
-/* INTRO SOUND */
-
 let introSound = document.getElementById("introSound");
-
-// Play sound when the game opens
 introSound.play();
-
-// Stop sound after 8 seconds
 setTimeout(function () {
   introSound.pause();
   introSound.currentTime = 300;
 }, 11000);
-
 flashlight = 0;
-
-/* JUMP SCARE */
-
 setTimeout(function () {
   document.getElementById("jumpscareModal").style.display = "flex";
 
@@ -27,37 +17,22 @@ setTimeout(function () {
   document.getElementById("mid").innerHTML =
     '<img src="imagaes1/DinosGroupimg.png" class="grow" onclick="disappear()" id="dinosaur">';
 }, 18000);
-
-/* FLASHLIGHT */
-
 function toggleFlashlight() {
   document.getElementById("flashlight").classList.toggle("active");
 
   flashlight++;
-
-  // Change the mouse cursor
   document.body.classList.toggle("flashlight-cursor", flashlight % 2 == 1);
-
   console.log(flashlight);
 }
-// Click the flashlight item
-document.getElementById("flashlightItem").onclick = toggleFlashlight;
-
-// Click the inventory image
 document.querySelector(".inventory-image").onclick = toggleFlashlight;
-
-/* LIGHT FOLLOWS MOUSE */
-
 document.addEventListener("mousemove", function (event) {
   document
     .getElementById("flashlight")
     .style.setProperty("--x", event.clientX + "px");
-
   document
     .getElementById("flashlight")
     .style.setProperty("--y", event.clientY + "px");
 });
-
 function playSound() {
   document.getElementById("dinoSounds").play();
 }
@@ -80,9 +55,6 @@ document
       document.getElementById("third").style.display = "flex";
     }
   });
-
-/* RESET GAME */
-
 function resetGame() {
   location.reload();
 }
