@@ -15,29 +15,23 @@
     <!-- FIRST MODAL / WELCOME SCREEN -->
     <div id="welcomeModal" class="welcome-modal">
       <div class="welcome-content">
-        <h1>WELCOME TO JURASSIC PARK</h1>
+        <h1>ESCAPE THE TUNNEL !</h1>
 
-        <p>Your escape adventure is about to begin...</p>
+        <p>Use the flashlight in your inventory against them !</p>
 
-        <button onclick="closeWelcomeModal()">START GAME</button>
+        <button onclick="closeWelcomeModal()">OKAY</button>
       </div>
     </div>
 
     <!-- SECOND MODAL -->
     <div id="second" class="modal2">
-      <div class="modal-content">
-        <div class="modal2-front green">
-          <img
-            src="imagaes1/Entrada Industrial do Jurassic Park.png"
-            alt="Next scene"
-            id="doors"
-            onclick="OpenDoor()"
-          />
-        </div>
-        <div class="modal2-low black">
-          <button id="continue" onclick="OpenDoor()">CONTINUE</button>
-        </div>
-      </div>
+      <img
+        src="imagaes1/Entrada Industrial do Jurassic Park.png"
+        alt="Next scene"
+        id="doors"
+        class="final-image"
+        onclick="OpenDoor()"
+      />
     </div>
 
     <!-- THIRD MODAL -->
@@ -64,11 +58,6 @@
 
     <!-- BOTTOM ROW -->
     <div class="bottom-row">
-      <!-- LIFE BAR -->
-      <div class="box">
-        alt="Player life bar" class="life-image" onclick="modalOpen()" />
-      </div>
-
       <!-- INVENTORY BAR -->
       <div class="inventory">
         <img
@@ -77,17 +66,6 @@
           class="inventory-image"
         />
       </div>
-
-      <!-- FLASHLIGHT -->
-      <div class="box">
-        <img
-          src="imagaes1/images-removebg-preview (9).png"
-          alt="Flashlight"
-          id="flashlightItem"
-          class="flashlight-image"
-        />
-      </div>
-    </div>
 
     <!-- DINOSAUR SOUND -->
     <audio src="sounds/dinoSounds.mp3" id="dinoSounds"></audio>
@@ -100,3 +78,4 @@
     <script src="script.js"></script>
   </body>
 </html>
+
